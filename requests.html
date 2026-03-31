@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="text-align:center;">
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>User Requests</h2>
+
+{% for r in data %}
+<p>{{r[0]}} requested: {{r[1]}}</p>
+{% endfor %}
+
+</body>
+</html>

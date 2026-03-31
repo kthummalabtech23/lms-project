@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body { text-align:center; background:#f4f4f4; }
+
+.card {
+    background:white;
+    margin:10px auto;
+    padding:15px;
+    border-radius:10px;
+    max-width:300px;
+}
+
+a {
+    background:green;
+    color:white;
+    padding:5px 10px;
+    text-decoration:none;
+}
+</style>
+
+</head>
+<body>
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>Search Results</h2>
+
+{% for b in data %}
+<div class="card">
+<p>{{b[1]}} - {{b[2]}}</p>
+<p>Status: {{b[3]}}</p>
+
+{% if b[3] == "Available" %}
+<a href="/reserve/{{b[1]}}">Reserve</a>
+{% else %}
+<p style="color:red;">Out of Stock</p>
+{% endif %}
+</div>
+{% endfor %}
+
+</body>
+</html>

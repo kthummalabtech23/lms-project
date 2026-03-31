@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 10px;
+    max-width: 350px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+}
+
+a {
+    display: block;
+    margin: 10px;
+}
+</style>
+
+</head>
+<body>
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>User Dashboard</h2>
+
+<div class="card">
+<h3>Search Book</h3>
+<form action="/search" method="POST">
+<input name="book" placeholder="Enter book name">
+<button>Search</button>
+</form>
+</div>
+
+<div class="card">
+<h3>Suggest New Book</h3>
+<form action="/request" method="POST">
+<input name="book" placeholder="Enter book name">
+<button>Request</button>
+</form>
+</div>
+
+<a href="/fine">Check Fine</a>
+<a href="/feedback">Feedback</a>
+
+</body>
+</html>

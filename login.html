@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 90%;
+    max-width: 250px;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 90%;
+    max-width: 250px;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+a {
+    display: block;
+    margin-top: 15px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+
+</head>
+<body>
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>Login</h2>
+
+<form method="POST">
+Username: <input name="username" placeholder="Enter username"><br>
+Password: <input type="password" name="password" placeholder="Enter password"><br>
+<button>Login</button>
+</form>
+
+<a href="/signup">New User? Signup</a>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+h2 {
+    margin-bottom: 30px;
+}
+
+a {
+    display: block;
+    width: 90%;
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 12px;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+@media (min-width: 600px) {
+    a {
+        width: 300px;
+    }
+}
+</style>
+
+</head>
+<body>
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>Select Role</h2>
+
+<a href="/login">User</a>
+<a href="/librarian">Librarian</a>
+
+</body>
+</html>

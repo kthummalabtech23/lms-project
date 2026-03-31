@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="text-align:center; background:#f4f4f4;">
+<div style="background:#007bff; padding:10px; color:white;">
+    <a href="/" style="color:white; margin:10px;">Home</a>
+    <a href="/user" style="color:white; margin:10px;">Dashboard</a>
+    <a href="/librarian" style="color:white; margin:10px;">Librarian</a>
+    <a href="/logout" style="color:white; margin:10px;">Logout</a>
+</div>
+<h2>Librarian Dashboard</h2>
+
+<div style="background:white; padding:20px; margin:10px;">
+<h3>Add Book</h3>
+<form action="/add" method="POST">
+<input name="title" placeholder="Title"><br>
+<input name="author" placeholder="Author"><br>
+<button>Add</button>
+</form>
+</div>
+
+<div style="background:white; padding:20px; margin:10px;">
+<h3>Update Book</h3>
+<form action="/update" method="POST">
+<input name="book" placeholder="Book name"><br>
+<button>Update</button>
+</form>
+</div>
+
+<a href="/requests">View Requests</a>
+
+<div style="background:white; padding:20px; margin:10px;">
+<h3>Add Fine</h3>
+<form action="/addfine" method="POST">
+<input name="user" placeholder="Username"><br>
+<input name="amount" placeholder="Amount"><br>
+<button>Add Fine</button>
+</form>
+</div>
+
+</body>
+</html>
